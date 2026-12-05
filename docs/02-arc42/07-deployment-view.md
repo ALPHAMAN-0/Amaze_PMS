@@ -1,17 +1,21 @@
 # 7. Deployment view
 
+The purpose of this section is to show where the site is built and served, and which settings it reads.
+
+The diagram is in [C4 deployment view](../03-c4-model/05-deployment.md).
+
 ## Build and run
 
 | Step | Command or file | Notes |
 |------|-----------------|-------|
 | Install | `npm ci` (CI) or `npm install` (local) | Uses `package-lock.json` |
 | Develop | `npm run dev` | Runs `next dev --turbopack` on port 3000 |
-| Build locally | `npm run build` | Runs `next build --turbopack` and writes the out folder |
-| Preview | `npx serve out` | Serves the export (README.md) |
-| Lint | `npm run lint` | Runs `eslint` |
-| Test | `npm test` | Runs three Node test files |
+| Build locally | `npm run build` | Runs `next build --turbopack` and writes the `out` folder |
+| Start | `npm run start` | Runs `next start`. The export is served as files, so `npx serve out` (README) is the simpler preview. |
+| Lint | `npm run lint` | Runs `eslint`. Not run by CI. |
+| Test | `npm test` | Runs three Node test files. Not run by CI. |
 
-No `Dockerfile`, compose file, or hosting config exists in the repository.
+No `Dockerfile`, compose file or hosting config for another platform exists in the repository.
 
 ## Deployment pipeline
 
@@ -38,19 +42,20 @@ flowchart TD
 
 Source: `.github/workflows/deploy.yml`. The workflow also runs on `workflow_dispatch`. Its permissions are `contents: read`, `pages: write` and `id-token: write`. A concurrency group named `pages` stops overlapping deploys.
 
-The CI build runs `npx next build`. The local `npm run build` adds `--turbopack`. The two commands differ (see [risks](11-risks-and-technical-debt.md)).
+The CI build runs `npx next build`. The local `npm run build` adds `--turbopack`. The two commands differ (see [risks](11-risks-and-technical-debt.md), R-04).
 
 ## Configuration
 
-| Name | Set by | Used in | Purpose |
-|------|--------|---------|---------|
+| Environment variable | Set by | Used in | Purpose |
+|----------------------|--------|---------|---------|
 | `GITHUB_ACTIONS` | GitHub Actions | `next.config.ts` | Turns on the base path |
 | `GITHUB_REPOSITORY` | GitHub Actions | `next.config.ts` | Gives the base path from the repository name |
 
-The repository reads no other environment variables. No secret values are needed for the build. The `.gitignore` file has a heading for env files, but it has no env-file rule (see [risks](11-risks-and-technical-debt.md)).
+The repository reads no other environment variables. No secret values are needed for the build. The `.gitignore` file has a heading for env files but no env-file rule (see [risks](11-risks-and-technical-debt.md), R-02).
 
 ## One-time setup
-Repository Settings, then Pages, then Build and deployment, then Source set to GitHub Actions (README.md).
+
+Repository Settings, then Pages, then Build and deployment, then Source set to GitHub Actions (`README.md`).
 
 ## Where it runs
 
@@ -58,3 +63,5 @@ Repository Settings, then Pages, then Build and deployment, then Source set to G
 |-------------|-----------|-----------|
 | Local dev or local preview | none | the domain root |
 | GitHub Pages | the repository name as a sub-path | the repository sub-path |
+
+**Evidence:** `package.json`, `next.config.ts`, `.github/workflows/deploy.yml`, `.gitignore`, `README.md`

@@ -1,6 +1,6 @@
 # 6. Runtime view
 
-The site has no server logic at run time. The scenarios below run in the visitor's browser.
+The purpose of this section is to show how the main scenarios run. The site has no server logic at run time, so every scenario runs in the visitor's browser.
 
 ## Scenario 1: Visitor opens the home page
 
@@ -19,7 +19,7 @@ sequenceDiagram
     Browser->>Browser: loads stats scene and services rail on demand
 ```
 
-The hero headline is server-rendered, so it shows before hydration (README.md). Source: `src/app/page.tsx`, `src/components/providers/SmoothScrollProvider.tsx`.
+The hero headline is server-rendered and uses CSS keyframes, so it shows before hydration (`README.md`). Source: `src/app/page.tsx`, `src/components/providers/SmoothScrollProvider.tsx`.
 
 ## Scenario 2: Visitor submits the contact form
 
@@ -61,4 +61,6 @@ sequenceDiagram
     Stats-->>Browser: sets end states and final counter values
 ```
 
-Source: `src/components/providers/SmoothScrollProvider.tsx`, `src/components/sections/home/StatsScene.tsx`. The CSS keyframes also stop for reduced motion (README.md). Behaviour is not tested in a browser. See [the traceability matrix](../requirements/traceability-matrix.md).
+Source: `src/components/providers/SmoothScrollProvider.tsx`, `src/components/sections/home/StatsScene.tsx`. The CSS keyframes also stop for reduced motion (`src/app/globals.css`). Behaviour is not tested in a browser. See [the traceability matrix](../05-rtm/README.md).
+
+**Evidence:** `src/app/page.tsx`, `src/components/sections/contact/ContactForm.tsx`, `src/components/providers/SmoothScrollProvider.tsx`, `src/components/sections/home/StatsScene.tsx`, `src/app/globals.css`
