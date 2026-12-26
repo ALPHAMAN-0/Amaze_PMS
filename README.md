@@ -25,7 +25,7 @@ flowchart TD
 
 | Layer | Choice |
 | --- | --- |
-| Framework | Next.js 15 (App Router, Turbopack) + React 19 |
+| Framework | Next.js 16 (App Router, Turbopack) + React 19 |
 | Language | TypeScript 5 |
 | Styling | Tailwind CSS v4 + hand-written CSS layer (tokens, keyframes, glass utilities) |
 | Micro-interactions | Motion (Framer Motion) 12 |
@@ -134,4 +134,4 @@ Decisions worth noting:
 
 ---
 
-Built with Next.js 15 · Tailwind v4 · Motion · GSAP · Lenis.
+Built with Next.js 16 · Tailwind v4 · Motion · GSAP · Lenis.

@@ -2,7 +2,7 @@
 
 This folder holds the architecture of Amaze PMS in the arc42 structure, with one file per section. Generated on 2026-12-06 from the code in this repository.
 
-Amaze PMS is a static marketing site for a facility-management company. It is built with Next.js 15 (App Router), React 19 and TypeScript. The build writes static files that GitHub Pages serves. Animation uses GSAP, Lenis and Motion. All copy is in one typed content module. The contact form validates input but does not send it anywhere yet.
+Amaze PMS is a static marketing site for a facility-management company. It is built with Next.js 16 (App Router), React 19 and TypeScript. The build writes static files that GitHub Pages serves. Animation uses GSAP, Lenis and Motion. All copy is in one typed content module. The contact form validates input but does not send it anywhere yet.
 
 ## Sections
 

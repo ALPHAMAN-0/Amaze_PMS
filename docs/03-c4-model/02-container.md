@@ -7,7 +7,7 @@ flowchart TB
     visitor(["<b>Visitor</b><br/>[Person]"])
     maintainer(["<b>Maintainer</b><br/>[Person]"])
     subgraph boundary ["Amaze PMS Website [Software System]"]
-        site["<b>Static Site</b><br/>[Container: Next.js 15 static export, React 19]<br/>Renders the pages, sections and contact form in the browser"]
+        site["<b>Static Site</b><br/>[Container: Next.js 16 static export, React 19]<br/>Renders the pages, sections and contact form in the browser"]
         ci["<b>Deploy Workflow</b><br/>[Container: GitHub Actions, Node 20]<br/>Builds the static export and uploads it"]
     end
     gh["<b>GitHub Repository</b><br/>[External System]"]
@@ -36,7 +36,7 @@ flowchart TB
 
 | Element | Type | Technology | Responsibility |
 |---------|------|------------|----------------|
-| Static Site | Container | Next.js 15.5 static export, React 19, TypeScript | Pages, sections, metadata and the contact form, run in the visitor's browser |
+| Static Site | Container | Next.js 16.5 static export, React 19, TypeScript | Pages, sections, metadata and the contact form, run in the visitor's browser |
 | Deploy Workflow | Container | GitHub Actions, Node 20, `actions/deploy-pages` | Installs, builds the `out` folder, and deploys it on push to `main` or by hand |
 | GitHub Repository | External system | git | Source storage |
 | GitHub Pages | External system | Static hosting | Serves the built files |

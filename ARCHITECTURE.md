@@ -3,7 +3,7 @@ tags: [architecture, Amaze_PMS]
 ---
 
 ## Stack
-- Next.js 15 (App Router, Turbopack), React 19, TypeScript 5 (package.json)
+- Next.js 16 (App Router, Turbopack), React 19, TypeScript 5 (package.json)
 - Tailwind CSS v4 (postcss.config.mjs, package.json devDependencies)
 - Animation: GSAP 3.15 + @gsap/react, Motion (Framer Motion) 12, Lenis smooth scroll (package.json dependencies)
 - Static export deploy to GitHub Pages via .github/workflows/deploy.yml (README.md)

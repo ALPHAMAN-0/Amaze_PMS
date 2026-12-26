@@ -9,7 +9,7 @@ flowchart TB
         artifact["Static export (out folder)<br/>[Artifact: uploaded Pages artifact]"]
     end
     subgraph pagesNode ["GitHub Pages [Deployment node: static hosting]"]
-        siteI["<b>Static Site</b><br/>[Container: Next.js 15 static export]<br/>Served at the repository sub-path"]
+        siteI["<b>Static Site</b><br/>[Container: Next.js 16 static export]<br/>Served at the repository sub-path"]
     end
     subgraph browser ["Visitor browser [Deployment node: web browser]"]
         appI["<b>Static Site instance</b><br/>[Container: React 19 in the browser]<br/>Hydrates and runs the animations"]

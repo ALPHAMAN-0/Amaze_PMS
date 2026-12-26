@@ -50,7 +50,7 @@ The site has no data store of its own. The contact form keeps its values in brow
 | Visitor | Person | 01, 02 |
 | Maintainer | Person | 01, 02, 05 |
 | Amaze PMS Website | Software system | 01, 02 |
-| Static Site | Container: Next.js 15 static export, React 19 | 02, 03, 05 |
+| Static Site | Container: Next.js 16 static export, React 19 | 02, 03, 05 |
 | Deploy Workflow | Container: GitHub Actions workflow | 02, 05 |
 | App Router, Layout and Providers, Page Sections, Contact Form, UI Primitives, SVG Graphics, Content Module, Animation Helpers | Components of the Static Site | 03 |
 | GitHub Repository, GitHub Pages, Google Fonts, Mail Client, Phone Dialer | External systems | 01, 02, 05 |
