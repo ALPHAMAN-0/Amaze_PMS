@@ -34,7 +34,7 @@ flowchart TB
 |---------|------|------------|----------------|
 | Visitor | Person | Web browser | Reads the pages and submits the contact form |
 | Maintainer | Person | git, Node.js | Edits the content and code, and pushes to `main` |
-| Amaze PMS Website | Software system | Next.js 15, React 19 | The site described in these docs |
+| Amaze PMS Website | Software system | Next.js 16, React 19 | The site described in these docs |
 | GitHub Repository | External system | git, GitHub Actions | Source storage and trigger for the deploy |
 | GitHub Pages | External system | Static hosting | Serves the built files |
 | Google Fonts | External system | `next/font/google` | Font files used at build time (inferred) |

@@ -6,7 +6,7 @@ The purpose of this section is to list the limits that the technology, the organ
 
 | Constraint | Detail | Source |
 |------------|--------|--------|
-| Framework | Next.js 15.5.27 with the App Router, React 19.1.0 | `package.json` |
+| Framework | Next.js 16.5.3 with the App Router, React 19.3.1 | `package.json` |
 | Language | TypeScript 5, `strict` mode on | `package.json`, `tsconfig.json` |
 | Static output | `output: "export"`. No server runtime at run time. | `next.config.ts` |
 | Hosting | GitHub Pages, deployed from GitHub Actions | `.github/workflows/deploy.yml` |

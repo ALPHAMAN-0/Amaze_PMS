@@ -7,7 +7,7 @@ This diagram zooms into the Static Site container. It is for developers. The Dep
 ```mermaid
 flowchart TB
     visitor(["<b>Visitor</b><br/>[Person]"])
-    subgraph siteBoundary ["Static Site [Container: Next.js 15 static export]"]
+    subgraph siteBoundary ["Static Site [Container: Next.js 16 static export]"]
         appRouter["<b>App Router</b><br/>[Component: Next.js App Router]<br/>Routes, metadata, sitemap, robots and 404 page"]
         layout["<b>Layout and Providers</b><br/>[Component: React]<br/>Root layout, fonts, JSON-LD, header, footer and smooth scroll"]
         sections["<b>Page Sections</b><br/>[Component: React]<br/>One component per visible section of each page"]

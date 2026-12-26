@@ -1,6 +1,6 @@
 # Amaze PMS: documentation
 
-Amaze PMS is the public marketing website of a facility-management company in Hyderabad. It is a Next.js 15 (App Router) and React 19 app written in TypeScript. The build writes static files that GitHub Pages serves, so the site has no server code and no database.
+Amaze PMS is the public marketing website of a facility-management company in Hyderabad. It is a Next.js 16 (App Router) and React 19 app written in TypeScript. The build writes static files that GitHub Pages serves, so the site has no server code and no database.
 
 ## The five pillars
 
